@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="format">
+        <item>MPEG4 media file format (MP4)</item>
+        <item>AAC ADTS file format</item>
+        <item>AMR NB file format</item>
+        <item>AMR WB file format</item>
+        <item>3GPP media file format</item>
+        <item>VP8/VORBIS data in a WEBM container</item>
+    </string-array>
+
+    <string-array name="formatValues">
+        <item>MPEG_4</item>
+        <item>AAC_ADTS</item>
+        <item>AMR_NB</item>
+        <item>AMR_WB</item>
+        <item>THREE_GPP</item>
+        <item>WEBM</item>
+    </string-array>
+
+        <string-array name="bitrate">
+            <item>12000 (Recommended - High Quality)</item>
+            <item>15000 (Very High Quality)</item>
+            <item>20000 (Ultra High Quality)</item>
+            <item>8000 (Good Quality)</item>
+            <item>10000 (High Quality)</item>
+            <item>5000 (Medium Quality)</item>
+            <item>3000 (Low Quality)</item>
+        </string-array>
+
+        <string-array name="bitrateValues">
+            <item>12000</item>
+            <item>15000</item>
+            <item>20000</item>
+            <item>8000</item>
+            <item>10000</item>
+            <item>5000</item>
+            <item>3000</item>
+        </string-array>
+
+    <string-array name="framerate">
+        <item>30 (Standard - Recommended)</item>
+        <item>24 (Cinematic)</item>
+        <item>60 (Smooth)</item>
+        <item>15 (Low quality)</item>
+        <item>20</item>
+    </string-array>
+
+    <string-array name="framerateValues">
+        <item>30</item>
+        <item>24</item>
+        <item>60</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
+
+    <string-array name="audio">
+        <item>AAC Low Complexity (AAC-LC) audio codec</item>
+        <item>Enhanced Low Delay AAC (AAC-ELD) audio codec</item>
+        <item>AMR (Narrowband) audio codec</item>
+        <item>AMR (Wideband) audio codec</item>
+        <item>High Efficiency AAC (HE-AAC) audio codec</item>
+        <item>Ogg Vorbis audio codec</item>
+    </string-array>
+
+    <string-array name="audioValues">
+        <item>AAC</item>
+        <item>AAC_ELD</item>
+        <item>AMR_NB</item>
+        <item>AMR_WB</item>
+        <item>HE_AAC</item>
+        <item>VORBIS</item>
+    </string-array>
+
+    <string-array name="resolution">
+        <item>1080p (Full HD - 1920x1080)</item>
+        <item>720p (HD - 1280x720)</item>
+        <item>480p (SD - 854x480)</item>
+        <item>360p (360p - 640x360)</item>
+        <item>240p (240p - 426x240)</item>
+    </string-array>
+
+    <string-array name="resolutionValues">
+        <item>1080p</item>
+        <item>720p</item>
+        <item>480p</item>
+        <item>360p</item>
+        <item>240p</item>
+    </string-array>
+
+    <string-array name="audioSource">
+        <item>Microphone</item>
+        <item>Internal Audio (Android 10+)</item>
+        <item>None</item>
+    </string-array>
+
+    <string-array name="audioSourceValues">
+        <item>Microphone</item>
+        <item>Internal Audio</item>
+        <item>None</item>
+    </string-array>
+
+    <string-array name="saveLocation">
+        <item>DCIM/ScreenRecordings (Gallery)</item>
+        <item>Movies/ScreenRecordings</item>
+    </string-array>
+
+    <string-array name="saveLocationValues">
+        <item>DCIM</item>
+        <item>Movies</item>
+    </string-array>
+
+</resources>

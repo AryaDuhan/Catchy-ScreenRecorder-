@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="VIDEO SETTINGS" >
+        <ListPreference
+            android:title="Video Resolution"
+            android:summary="Select video resolution. Higher resolution = larger file size and better quality. 720p is recommended for best compatibility."
+            android:key="prefResolution"
+            android:entries="@array/resolution"
+            android:entryValues="@array/resolutionValues"
+            android:defaultValue="720p" />
+
+        <ListPreference
+            android:title="Output Format"
+            android:summary="Specify output video format. MP4 is recommended for best compatibility."
+            android:key="prefOutput"
+            android:entries="@array/format"
+            android:entryValues="@array/formatValues"
+            android:defaultValue="MPEG_4" />
+
+            <ListPreference
+                android:title="Encoding Bitrate"
+                android:summary="Set encoding bitrate (in kbps). Higher bitrate = better quality but larger file size. 12000 kbps (12 Mbps) is recommended for high-resolution recordings."
+                android:key="prefBitrate"
+                android:entries="@array/bitrate"
+                android:entryValues="@array/bitrateValues"
+                android:defaultValue="12000" />
+
+        <ListPreference
+            android:title="Frame Rate"
+            android:summary="Set frame rate (fps). Higher frame rate = smoother video but larger file size. 30 fps is standard and recommended for best compatibility."
+            android:key="prefFrameRate"
+            android:entries="@array/framerate"
+            android:entryValues="@array/framerateValues"
+            android:defaultValue="30" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="AUDIO SETTINGS" >
+        <ListPreference
+            android:title="Audio Source"
+            android:summary="Select audio source for recording. Internal Audio captures device sounds (Android 10+). Microphone captures external audio."
+            android:key="prefAudioSource"
+            android:entries="@array/audioSource"
+            android:entryValues="@array/audioSourceValues"
+            android:defaultValue="Internal Audio" />
+
+        <ListPreference
+            android:title="Audio Encoder"
+            android:summary="Specify audio encoder. AAC is recommended for best quality and compatibility."
+            android:key="prefAudio"
+            android:entries="@array/audio"
+            android:entryValues="@array/audioValues"
+            android:defaultValue="AAC" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="STORAGE SETTINGS" >
+        <ListPreference
+            android:title="Save Location"
+            android:summary="Choose where to save recordings. DCIM/ScreenRecordings is recommended for easy access in Gallery."
+            android:key="prefSaveLocation"
+            android:entries="@array/saveLocation"
+            android:entryValues="@array/saveLocationValues"
+            android:defaultValue="DCIM" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="RESET">
+        <Preference
+            android:title="Reset Settings"
+            android:summary="Tap for default settings."
+            android:key="prefClear"/>
+    </PreferenceCategory>
+
+</PreferenceScreen>
